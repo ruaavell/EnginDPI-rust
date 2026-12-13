@@ -1,0 +1,8 @@
+[package]
+name = "EnginDPI"
+version = "0.2.0"
+edition = "2021"
+
+[profile.release]
+strip = true
+lto = true
